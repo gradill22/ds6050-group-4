@@ -1,0 +1,12 @@
+*.env
+.venv/
+.vscode/
+.vs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+data/Training/*
+data/Testing/*
+data/.complete
